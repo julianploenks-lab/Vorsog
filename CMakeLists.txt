@@ -23,8 +23,8 @@ juce_add_plugin(Vorsog
     PRODUCT_NAME "Vorsog")
 
 target_sources(Vorsog PRIVATE
-    Source/PluginProcessor.cpp
-    Source/PluginProcessor.h)
+    PluginProcessor.cpp
+    PluginProcessor.h)
 
 target_compile_definitions(Vorsog PUBLIC
     JUCE_WEB_BROWSER=0
